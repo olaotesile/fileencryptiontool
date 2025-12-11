@@ -1,0 +1,14 @@
+# Build artifacts
+*.exe
+*.o
+
+# Test files
+*.enc
+test_decrypted.txt
+
+# VS Code
+.vscode/
+
+# System
+Thumbs.db
+Desktop.ini
